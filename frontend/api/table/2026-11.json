@@ -9,80 +9,90 @@
       "aircraft_model": "G650",
       "engine_manufacturer": "Rolls-Royce",
       "engine_model": "BR725",
-      "total_hours": 901.9,
-      "total_landings": 388,
-      "aircraft_market_share": 13.01,
-      "engine_market_share": 49.34
+      "total_hours": 931.3,
+      "total_landings": 396,
+      "aircraft_market_share": 13.08,
+      "engine_market_share": 49.66
     },
     {
       "aircraft_manufacturer": "Bombardier",
       "aircraft_model": "Global 6000",
       "engine_manufacturer": "Rolls-Royce",
       "engine_model": "BR710",
-      "total_hours": 877.1,
-      "total_landings": 361,
-      "aircraft_market_share": 12.65,
-      "engine_market_share": 49.34
+      "total_hours": 913.3,
+      "total_landings": 376,
+      "aircraft_market_share": 12.83,
+      "engine_market_share": 49.66
     },
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 2000",
       "engine_manufacturer": "Pratt & Whitney Canada",
       "engine_model": "PW308C",
-      "total_hours": 794.9,
-      "total_landings": 524,
-      "aircraft_market_share": 11.47,
-      "engine_market_share": 27.18
+      "total_hours": 811.1,
+      "total_landings": 534,
+      "aircraft_market_share": 11.39,
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 900",
       "engine_manufacturer": "Honeywell",
       "engine_model": "TFE731",
-      "total_hours": 594.9,
-      "total_landings": 363,
-      "aircraft_market_share": 8.58,
-      "engine_market_share": 16.77
+      "total_hours": 612.0,
+      "total_landings": 372,
+      "aircraft_market_share": 8.6,
+      "engine_market_share": 16.61
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G550",
       "engine_manufacturer": "Rolls-Royce",
       "engine_model": "BR710",
-      "total_hours": 576.7,
-      "total_landings": 283,
-      "aircraft_market_share": 8.32,
-      "engine_market_share": 49.34
+      "total_hours": 588.6,
+      "total_landings": 290,
+      "aircraft_market_share": 8.27,
+      "engine_market_share": 49.66
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G450",
       "engine_manufacturer": "Rolls-Royce",
       "engine_model": "Tay 611-8C",
-      "total_hours": 526.2,
-      "total_landings": 321,
-      "aircraft_market_share": 7.59,
-      "engine_market_share": 49.34
+      "total_hours": 554.6,
+      "total_landings": 334,
+      "aircraft_market_share": 7.79,
+      "engine_market_share": 49.66
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
       "aircraft_model": "Citation X",
       "engine_manufacturer": "Rolls-Royce",
       "engine_model": "AE 3007",
-      "total_hours": 344.3,
-      "total_landings": 254,
-      "aircraft_market_share": 4.97,
-      "engine_market_share": 49.34
+      "total_hours": 348.9,
+      "total_landings": 256,
+      "aircraft_market_share": 4.9,
+      "engine_market_share": 49.66
     },
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 7X",
       "engine_manufacturer": "Pratt & Whitney Canada",
       "engine_model": "PW307A",
-      "total_hours": 317.1,
-      "total_landings": 127,
-      "aircraft_market_share": 4.57,
-      "engine_market_share": 27.18
+      "total_hours": 327.7,
+      "total_landings": 130,
+      "aircraft_market_share": 4.6,
+      "engine_market_share": 27.12
+    },
+    {
+      "aircraft_manufacturer": "Bombardier",
+      "aircraft_model": "Learjet",
+      "engine_manufacturer": "Honeywell",
+      "engine_model": "TFE731",
+      "total_hours": 208.1,
+      "total_landings": 168,
+      "aircraft_market_share": 2.92,
+      "engine_market_share": 16.61
     },
     {
       "aircraft_manufacturer": "Pilatus",
@@ -91,28 +101,18 @@
       "engine_model": "FJ44",
       "total_hours": 206.7,
       "total_landings": 157,
-      "aircraft_market_share": 2.98,
-      "engine_market_share": 3.71
-    },
-    {
-      "aircraft_manufacturer": "Bombardier",
-      "aircraft_model": "Learjet",
-      "engine_manufacturer": "Honeywell",
-      "engine_model": "TFE731",
-      "total_hours": 205.7,
-      "total_landings": 164,
-      "aircraft_market_share": 2.97,
-      "engine_market_share": 16.77
+      "aircraft_market_share": 2.9,
+      "engine_market_share": 3.61
     },
     {
       "aircraft_manufacturer": "Embraer",
       "aircraft_model": "Phenom 300",
       "engine_manufacturer": "Pratt & Whitney Canada",
       "engine_model": "PW535",
-      "total_hours": 195.7,
-      "total_landings": 161,
-      "aircraft_market_share": 2.82,
-      "engine_market_share": 27.18
+      "total_hours": 206.5,
+      "total_landings": 165,
+      "aircraft_market_share": 2.9,
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Bombardier",
@@ -121,8 +121,18 @@
       "engine_model": "HTF7350",
       "total_hours": 159.1,
       "total_landings": 100,
-      "aircraft_market_share": 2.3,
-      "engine_market_share": 16.77
+      "aircraft_market_share": 2.24,
+      "engine_market_share": 16.61
+    },
+    {
+      "aircraft_manufacturer": "Eclipse Aerospace",
+      "aircraft_model": "Eclipse 500",
+      "engine_manufacturer": "Pratt & Whitney Canada",
+      "engine_model": "PW610F",
+      "total_hours": 120.3,
+      "total_landings": 124,
+      "aircraft_market_share": 1.69,
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Bombardier",
@@ -131,18 +141,8 @@
       "engine_model": "HTF7000",
       "total_hours": 119.7,
       "total_landings": 80,
-      "aircraft_market_share": 1.73,
-      "engine_market_share": 16.77
-    },
-    {
-      "aircraft_manufacturer": "Eclipse Aerospace",
-      "aircraft_model": "Eclipse 500",
-      "engine_manufacturer": "Pratt & Whitney Canada",
-      "engine_model": "PW610F",
-      "total_hours": 117.9,
-      "total_landings": 122,
-      "aircraft_market_share": 1.7,
-      "engine_market_share": 27.18
+      "aircraft_market_share": 1.68,
+      "engine_market_share": 16.61
     },
     {
       "aircraft_manufacturer": "Bombardier",
@@ -151,8 +151,8 @@
       "engine_model": "Passport 20",
       "total_hours": 113.1,
       "total_landings": 50,
-      "aircraft_market_share": 1.63,
-      "engine_market_share": 3.0
+      "aircraft_market_share": 1.59,
+      "engine_market_share": 2.99
     },
     {
       "aircraft_manufacturer": "Bombardier",
@@ -161,8 +161,8 @@
       "engine_model": "BR710",
       "total_hours": 111.2,
       "total_landings": 67,
-      "aircraft_market_share": 1.6,
-      "engine_market_share": 49.34
+      "aircraft_market_share": 1.56,
+      "engine_market_share": 49.66
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
@@ -171,28 +171,28 @@
       "engine_model": "PW306D1",
       "total_hours": 106.8,
       "total_landings": 58,
-      "aircraft_market_share": 1.54,
-      "engine_market_share": 27.18
+      "aircraft_market_share": 1.5,
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Bombardier",
       "aircraft_model": "Challenger 605",
       "engine_manufacturer": "GE Aviation",
       "engine_model": "CF34-3B",
-      "total_hours": 94.6,
-      "total_landings": 65,
-      "aircraft_market_share": 1.36,
-      "engine_market_share": 3.0
+      "total_hours": 99.9,
+      "total_landings": 66,
+      "aircraft_market_share": 1.4,
+      "engine_market_share": 2.99
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
       "aircraft_model": "Citation Mustang",
       "engine_manufacturer": "Pratt & Whitney Canada",
       "engine_model": "PW615F",
-      "total_hours": 94.2,
-      "total_landings": 100,
-      "aircraft_market_share": 1.36,
-      "engine_market_share": 27.18
+      "total_hours": 96.3,
+      "total_landings": 104,
+      "aircraft_market_share": 1.35,
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
@@ -201,8 +201,8 @@
       "engine_model": "PW545",
       "total_hours": 63.6,
       "total_landings": 45,
-      "aircraft_market_share": 0.92,
-      "engine_market_share": 27.18
+      "aircraft_market_share": 0.89,
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Gulfstream",
@@ -211,18 +211,28 @@
       "engine_model": "HTF7250G",
       "total_hours": 59.5,
       "total_landings": 12,
-      "aircraft_market_share": 0.86,
-      "engine_market_share": 16.77
+      "aircraft_market_share": 0.84,
+      "engine_market_share": 16.61
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
       "aircraft_model": "Citation Sovereign",
       "engine_manufacturer": "Pratt & Whitney Canada",
       "engine_model": "PW306C",
-      "total_hours": 48.0,
-      "total_landings": 42,
+      "total_hours": 52.8,
+      "total_landings": 45,
+      "aircraft_market_share": 0.74,
+      "engine_market_share": 27.12
+    },
+    {
+      "aircraft_manufacturer": "Embraer",
+      "aircraft_model": "Legacy 600",
+      "engine_manufacturer": "Rolls-Royce",
+      "engine_model": "AE 3007",
+      "total_hours": 49.3,
+      "total_landings": 43,
       "aircraft_market_share": 0.69,
-      "engine_market_share": 27.18
+      "engine_market_share": 49.66
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
@@ -231,18 +241,8 @@
       "engine_model": "PW545",
       "total_hours": 47.7,
       "total_landings": 43,
-      "aircraft_market_share": 0.69,
-      "engine_market_share": 27.18
-    },
-    {
-      "aircraft_manufacturer": "Embraer",
-      "aircraft_model": "Legacy 600",
-      "engine_manufacturer": "Rolls-Royce",
-      "engine_model": "AE 3007",
-      "total_hours": 47.5,
-      "total_landings": 42,
-      "aircraft_market_share": 0.69,
-      "engine_market_share": 49.34
+      "aircraft_market_share": 0.67,
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Embraer",
@@ -251,8 +251,8 @@
       "engine_model": "PW617",
       "total_hours": 46.5,
       "total_landings": 42,
-      "aircraft_market_share": 0.67,
-      "engine_market_share": 27.18
+      "aircraft_market_share": 0.65,
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
@@ -261,8 +261,8 @@
       "engine_model": "FJ44",
       "total_hours": 43.2,
       "total_landings": 34,
-      "aircraft_market_share": 0.62,
-      "engine_market_share": 3.71
+      "aircraft_market_share": 0.61,
+      "engine_market_share": 3.61
     },
     {
       "aircraft_manufacturer": "Dassault",
@@ -271,18 +271,18 @@
       "engine_model": "PW307D",
       "total_hours": 36.4,
       "total_landings": 18,
-      "aircraft_market_share": 0.52,
-      "engine_market_share": 27.18
+      "aircraft_market_share": 0.51,
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Embraer",
       "aircraft_model": "Legacy 650",
       "engine_manufacturer": "Rolls-Royce",
       "engine_model": "AE 3007",
-      "total_hours": 22.0,
-      "total_landings": 16,
-      "aircraft_market_share": 0.32,
-      "engine_market_share": 49.34
+      "total_hours": 24.7,
+      "total_landings": 17,
+      "aircraft_market_share": 0.35,
+      "engine_market_share": 49.66
     },
     {
       "aircraft_manufacturer": "Gulfstream",
@@ -291,8 +291,8 @@
       "engine_model": "Pearl 700",
       "total_hours": 13.8,
       "total_landings": 3,
-      "aircraft_market_share": 0.2,
-      "engine_market_share": 49.34
+      "aircraft_market_share": 0.19,
+      "engine_market_share": 49.66
     },
     {
       "aircraft_manufacturer": "Embraer",
@@ -302,7 +302,7 @@
       "total_hours": 13.2,
       "total_landings": 6,
       "aircraft_market_share": 0.19,
-      "engine_market_share": 16.77
+      "engine_market_share": 16.61
     },
     {
       "aircraft_manufacturer": "Embraer",
@@ -312,7 +312,7 @@
       "total_hours": 7.6,
       "total_landings": 5,
       "aircraft_market_share": 0.11,
-      "engine_market_share": 16.77
+      "engine_market_share": 16.61
     },
     {
       "aircraft_manufacturer": "Gulfstream",
@@ -322,7 +322,7 @@
       "total_hours": 7.6,
       "total_landings": 5,
       "aircraft_market_share": 0.11,
-      "engine_market_share": 27.18
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Gulfstream",
@@ -332,7 +332,7 @@
       "total_hours": 7.6,
       "total_landings": 1,
       "aircraft_market_share": 0.11,
-      "engine_market_share": 27.18
+      "engine_market_share": 27.12
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
@@ -341,8 +341,8 @@
       "engine_model": "FJ44",
       "total_hours": 7.4,
       "total_landings": 8,
-      "aircraft_market_share": 0.11,
-      "engine_market_share": 3.71
+      "aircraft_market_share": 0.1,
+      "engine_market_share": 3.61
     },
     {
       "aircraft_manufacturer": "Embraer",
@@ -352,7 +352,7 @@
       "total_hours": 3.3,
       "total_landings": 2,
       "aircraft_market_share": 0.05,
-      "engine_market_share": 16.77
+      "engine_market_share": 16.61
     }
   ]
 }
