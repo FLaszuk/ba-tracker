@@ -1,0 +1,21 @@
+{
+  "report": {
+    "current_month": "2026-12",
+    "previous_month": "2026-11",
+    "flight_hours": {
+      "current": 97.2,
+      "previous": 8657.9,
+      "change_pct": -98.9
+    },
+    "landings": {
+      "current": 83,
+      "previous": 4895,
+      "change_pct": -98.3
+    },
+    "aircraft": {
+      "current": 79,
+      "previous": 1916,
+      "change_pct": -95.9
+    }
+  }
+}

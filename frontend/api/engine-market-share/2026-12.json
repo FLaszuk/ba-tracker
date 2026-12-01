@@ -1,0 +1,35 @@
+{
+  "month": "2026-12",
+  "data": [
+    {
+      "engine_manufacturer": "Rolls-Royce",
+      "total_hours": 34.1,
+      "total_landings": 31,
+      "market_share_pct": 35.1
+    },
+    {
+      "engine_manufacturer": "Honeywell",
+      "total_hours": 25.9,
+      "total_landings": 19,
+      "market_share_pct": 26.6
+    },
+    {
+      "engine_manufacturer": "Pratt & Whitney Canada",
+      "total_hours": 24.3,
+      "total_landings": 24,
+      "market_share_pct": 25.0
+    },
+    {
+      "engine_manufacturer": "Williams International",
+      "total_hours": 7.2,
+      "total_landings": 5,
+      "market_share_pct": 7.4
+    },
+    {
+      "engine_manufacturer": "GE Aviation",
+      "total_hours": 5.7,
+      "total_landings": 4,
+      "market_share_pct": 5.9
+    }
+  ]
+}

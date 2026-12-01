@@ -44,7 +44,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "manufacturers": {
     "Rolls-Royce": {
@@ -227,6 +228,10 @@
       "2026-11": {
         "hours": 4387.0,
         "landings": 2134
+      },
+      "2026-12": {
+        "hours": 34.1,
+        "landings": 31
       }
     },
     "Pratt & Whitney Canada": {
@@ -409,6 +414,10 @@
       "2026-11": {
         "hours": 2321.7,
         "landings": 1527
+      },
+      "2026-12": {
+        "hours": 24.3,
+        "landings": 24
       }
     },
     "Honeywell": {
@@ -591,6 +600,10 @@
       "2026-11": {
         "hours": 1399.7,
         "landings": 871
+      },
+      "2026-12": {
+        "hours": 25.9,
+        "landings": 19
       }
     },
     "Williams International": {
@@ -773,6 +786,10 @@
       "2026-11": {
         "hours": 294.9,
         "landings": 226
+      },
+      "2026-12": {
+        "hours": 7.2,
+        "landings": 5
       }
     },
     "GE Aviation": {
@@ -955,6 +972,10 @@
       "2026-11": {
         "hours": 254.6,
         "landings": 137
+      },
+      "2026-12": {
+        "hours": 5.7,
+        "landings": 4
       }
     }
   }
