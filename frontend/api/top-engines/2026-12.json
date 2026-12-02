@@ -4,26 +4,50 @@
     {
       "engine_manufacturer": "Rolls-Royce",
       "engine_model": "BR710",
-      "total_hours": 14.4,
-      "total_landings": 12
+      "total_hours": 47.4,
+      "total_landings": 24
     },
     {
-      "engine_manufacturer": "Honeywell",
-      "engine_model": "HTF7350",
-      "total_hours": 13.6,
-      "total_landings": 6
+      "engine_manufacturer": "Pratt & Whitney Canada",
+      "engine_model": "PW308C",
+      "total_hours": 24.0,
+      "total_landings": 11
     },
     {
       "engine_manufacturer": "Rolls-Royce",
       "engine_model": "AE 3007",
-      "total_hours": 11.2,
-      "total_landings": 9
+      "total_hours": 20.3,
+      "total_landings": 17
+    },
+    {
+      "engine_manufacturer": "Honeywell",
+      "engine_model": "HTF7350",
+      "total_hours": 16.9,
+      "total_landings": 12
+    },
+    {
+      "engine_manufacturer": "Pratt & Whitney Canada",
+      "engine_model": "PW535",
+      "total_hours": 15.9,
+      "total_landings": 12
     },
     {
       "engine_manufacturer": "Honeywell",
       "engine_model": "TFE731",
-      "total_hours": 9.8,
-      "total_landings": 7
+      "total_hours": 14.8,
+      "total_landings": 11
+    },
+    {
+      "engine_manufacturer": "Pratt & Whitney Canada",
+      "engine_model": "PW615F",
+      "total_hours": 9.2,
+      "total_landings": 6
+    },
+    {
+      "engine_manufacturer": "Rolls-Royce",
+      "engine_model": "Tay 611-8C",
+      "total_hours": 7.8,
+      "total_landings": 6
     },
     {
       "engine_manufacturer": "Williams International",
@@ -32,34 +56,10 @@
       "total_landings": 5
     },
     {
-      "engine_manufacturer": "Pratt & Whitney Canada",
-      "engine_model": "PW308C",
-      "total_hours": 6.7,
-      "total_landings": 6
-    },
-    {
       "engine_manufacturer": "GE Aviation",
       "engine_model": "CF34-3B",
-      "total_hours": 5.4,
-      "total_landings": 3
-    },
-    {
-      "engine_manufacturer": "Pratt & Whitney Canada",
-      "engine_model": "PW535",
-      "total_hours": 5.1,
-      "total_landings": 5
-    },
-    {
-      "engine_manufacturer": "Rolls-Royce",
-      "engine_model": "BR725",
-      "total_hours": 5.0,
-      "total_landings": 6
-    },
-    {
-      "engine_manufacturer": "Pratt & Whitney Canada",
-      "engine_model": "PW617",
-      "total_hours": 4.8,
-      "total_landings": 6
+      "total_hours": 6.9,
+      "total_landings": 4
     }
   ]
 }
