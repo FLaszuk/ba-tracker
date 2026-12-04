@@ -3,33 +3,33 @@
   "data": [
     {
       "engine_manufacturer": "Rolls-Royce",
-      "total_hours": 188.9,
-      "total_landings": 122,
-      "market_share_pct": 44.6
+      "total_hours": 304.2,
+      "total_landings": 205,
+      "market_share_pct": 46.5
     },
     {
       "engine_manufacturer": "Pratt & Whitney Canada",
-      "total_hours": 121.4,
-      "total_landings": 105,
-      "market_share_pct": 28.7
+      "total_hours": 196.2,
+      "total_landings": 159,
+      "market_share_pct": 30.0
     },
     {
       "engine_manufacturer": "Honeywell",
-      "total_hours": 71.4,
-      "total_landings": 57,
-      "market_share_pct": 16.8
-    },
-    {
-      "engine_manufacturer": "GE Aviation",
-      "total_hours": 22.3,
-      "total_landings": 11,
-      "market_share_pct": 5.3
+      "total_hours": 102.3,
+      "total_landings": 83,
+      "market_share_pct": 15.6
     },
     {
       "engine_manufacturer": "Williams International",
-      "total_hours": 19.8,
-      "total_landings": 22,
-      "market_share_pct": 4.7
+      "total_hours": 27.1,
+      "total_landings": 28,
+      "market_share_pct": 4.1
+    },
+    {
+      "engine_manufacturer": "GE Aviation",
+      "total_hours": 24.3,
+      "total_landings": 13,
+      "market_share_pct": 3.7
     }
   ]
 }
