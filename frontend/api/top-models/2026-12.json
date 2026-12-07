@@ -2,46 +2,46 @@
   "month": "2026-12",
   "data": [
     {
-      "aircraft_manufacturer": "Dassault",
-      "aircraft_model": "Falcon 2000",
-      "total_hours": 167.3,
-      "total_landings": 105
-    },
-    {
       "aircraft_manufacturer": "Bombardier",
       "aircraft_model": "Global 6000",
-      "total_hours": 250.7,
-      "total_landings": 100
+      "total_hours": 264.0,
+      "total_landings": 109
+    },
+    {
+      "aircraft_manufacturer": "Dassault",
+      "aircraft_model": "Falcon 2000",
+      "total_hours": 171.3,
+      "total_landings": 108
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G650",
-      "total_hours": 159.7,
-      "total_landings": 85
+      "total_hours": 190.8,
+      "total_landings": 94
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G450",
-      "total_hours": 164.4,
-      "total_landings": 81
+      "total_hours": 190.6,
+      "total_landings": 91
     },
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 900",
-      "total_hours": 109.9,
-      "total_landings": 69
-    },
-    {
-      "aircraft_manufacturer": "Gulfstream",
-      "aircraft_model": "G550",
-      "total_hours": 152.7,
-      "total_landings": 62
+      "total_hours": 115.5,
+      "total_landings": 73
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
       "aircraft_model": "Citation X",
-      "total_hours": 79.2,
-      "total_landings": 61
+      "total_hours": 89.6,
+      "total_landings": 66
+    },
+    {
+      "aircraft_manufacturer": "Gulfstream",
+      "aircraft_model": "G550",
+      "total_hours": 166.7,
+      "total_landings": 66
     },
     {
       "aircraft_manufacturer": "Embraer",
@@ -58,8 +58,8 @@
     {
       "aircraft_manufacturer": "Pilatus",
       "aircraft_model": "PC-24",
-      "total_hours": 44.8,
-      "total_landings": 35
+      "total_hours": 49.4,
+      "total_landings": 37
     }
   ]
 }
