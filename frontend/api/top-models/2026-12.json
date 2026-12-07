@@ -4,62 +4,62 @@
     {
       "aircraft_manufacturer": "Bombardier",
       "aircraft_model": "Global 6000",
-      "total_hours": 264.0,
-      "total_landings": 109
+      "total_hours": 274.8,
+      "total_landings": 119
     },
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 2000",
-      "total_hours": 171.3,
-      "total_landings": 108
+      "total_hours": 185.4,
+      "total_landings": 118
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G650",
-      "total_hours": 190.8,
-      "total_landings": 94
+      "total_hours": 199.3,
+      "total_landings": 102
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G450",
-      "total_hours": 190.6,
-      "total_landings": 91
+      "total_hours": 201.3,
+      "total_landings": 97
     },
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 900",
-      "total_hours": 115.5,
+      "total_hours": 130.3,
+      "total_landings": 84
+    },
+    {
+      "aircraft_manufacturer": "Gulfstream",
+      "aircraft_model": "G550",
+      "total_hours": 184.0,
       "total_landings": 73
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
       "aircraft_model": "Citation X",
-      "total_hours": 89.6,
-      "total_landings": 66
-    },
-    {
-      "aircraft_manufacturer": "Gulfstream",
-      "aircraft_model": "G550",
-      "total_hours": 166.7,
-      "total_landings": 66
+      "total_hours": 98.7,
+      "total_landings": 72
     },
     {
       "aircraft_manufacturer": "Embraer",
       "aircraft_model": "Phenom 300",
-      "total_hours": 55.8,
-      "total_landings": 49
+      "total_hours": 65.7,
+      "total_landings": 57
     },
     {
       "aircraft_manufacturer": "Bombardier",
       "aircraft_model": "Learjet",
-      "total_hours": 65.7,
-      "total_landings": 45
+      "total_hours": 71.7,
+      "total_landings": 52
     },
     {
       "aircraft_manufacturer": "Pilatus",
       "aircraft_model": "PC-24",
-      "total_hours": 49.4,
-      "total_landings": 37
+      "total_hours": 51.4,
+      "total_landings": 40
     }
   ]
 }
