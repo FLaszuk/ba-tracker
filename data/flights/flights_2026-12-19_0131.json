@@ -1,0 +1,972 @@
+[
+  {
+    "icao24": "0d07fc",
+    "callsign": "XAEMM",
+    "firstSeen": 1797642331,
+    "lastSeen": 1797643416,
+    "estDepartureAirport": null,
+    "estArrivalAirport": null,
+    "flight_hours": 0.3014,
+    "landing": 1
+  },
+  {
+    "icao24": "0d098a",
+    "callsign": "XAKAD",
+    "firstSeen": 1797643021,
+    "lastSeen": 1797644121,
+    "estDepartureAirport": null,
+    "estArrivalAirport": null,
+    "flight_hours": 0.3056,
+    "landing": 1
+  },
+  {
+    "icao24": "399043",
+    "callsign": "LEA169D",
+    "firstSeen": 1797626711,
+    "lastSeen": 1797647550,
+    "estDepartureAirport": "PANT",
+    "estArrivalAirport": "PHKO",
+    "flight_hours": 5.7886,
+    "landing": 1
+  },
+  {
+    "icao24": "491d85",
+    "callsign": "NJE286L",
+    "firstSeen": 1797607648,
+    "lastSeen": 1797643563,
+    "estDepartureAirport": "EINN",
+    "estArrivalAirport": "KLAX",
+    "flight_hours": 9.9764,
+    "landing": 1
+  },
+  {
+    "icao24": "4d20c8",
+    "callsign": "VJT598",
+    "firstSeen": 1797640926,
+    "lastSeen": 1797643459,
+    "estDepartureAirport": "WMSA",
+    "estArrivalAirport": "WSSL",
+    "flight_hours": 0.7036,
+    "landing": 1
+  },
+  {
+    "icao24": "4d2159",
+    "callsign": "MSA9761",
+    "firstSeen": 1797640756,
+    "lastSeen": 1797644165,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "LIPO",
+    "flight_hours": 0.9469,
+    "landing": 1
+  },
+  {
+    "icao24": "758253",
+    "callsign": "RPC718",
+    "firstSeen": 1797641480,
+    "lastSeen": 1797643850,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "RPLL",
+    "flight_hours": 0.6583,
+    "landing": 1
+  },
+  {
+    "icao24": "7c3b43",
+    "callsign": "LZP",
+    "firstSeen": 1797645756,
+    "lastSeen": 1797649376,
+    "estDepartureAirport": "YSCO",
+    "estArrivalAirport": "YSBK",
+    "flight_hours": 1.0056,
+    "landing": 1
+  },
+  {
+    "icao24": "7c5d78",
+    "callsign": "AE930",
+    "firstSeen": 1797637639,
+    "lastSeen": 1797644824,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "YSCB",
+    "flight_hours": 1.9958,
+    "landing": 1
+  },
+  {
+    "icao24": "a00037",
+    "callsign": "EJM19",
+    "firstSeen": 1797628450,
+    "lastSeen": 1797647617,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "KSFO",
+    "flight_hours": 5.3242,
+    "landing": 1
+  },
+  {
+    "icao24": "a03059",
+    "callsign": "N111EL",
+    "firstSeen": 1797623065,
+    "lastSeen": 1797646395,
+    "estDepartureAirport": "KPWA",
+    "estArrivalAirport": "KDAL",
+    "flight_hours": 6.4806,
+    "landing": 1
+  },
+  {
+    "icao24": "a05298",
+    "callsign": "LXJ679",
+    "firstSeen": 1797611259,
+    "lastSeen": 1797645158,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "PHKO",
+    "flight_hours": 9.4164,
+    "landing": 1
+  },
+  {
+    "icao24": "a0998a",
+    "callsign": "N138GL",
+    "firstSeen": 1797628570,
+    "lastSeen": 1797644404,
+    "estDepartureAirport": "KOAK",
+    "estArrivalAirport": "KTEB",
+    "flight_hours": 4.3983,
+    "landing": 1
+  },
+  {
+    "icao24": "a0b6b2",
+    "callsign": "EJA145",
+    "firstSeen": 1797646063,
+    "lastSeen": 1797648931,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "KIAD",
+    "flight_hours": 0.7967,
+    "landing": 1
+  },
+  {
+    "icao24": "a0be20",
+    "callsign": "EJA147",
+    "firstSeen": 1797638452,
+    "lastSeen": 1797644149,
+    "estDepartureAirport": "XS64",
+    "estArrivalAirport": "KICT",
+    "flight_hours": 1.5825,
+    "landing": 1
+  },
+  {
+    "icao24": "a0ceb3",
+    "callsign": "VJA151",
+    "firstSeen": 1797621856,
+    "lastSeen": 1797643976,
+    "estDepartureAirport": "KBFI",
+    "estArrivalAirport": "PHOG",
+    "flight_hours": 6.1444,
+    "landing": 1
+  },
+  {
+    "icao24": "a0cf55",
+    "callsign": "N151QS",
+    "firstSeen": 1797617720,
+    "lastSeen": 1797646634,
+    "estDepartureAirport": "SCEL",
+    "estArrivalAirport": "KFLL",
+    "flight_hours": 8.0317,
+    "landing": 1
+  },
+  {
+    "icao24": "a0d30c",
+    "callsign": "EJA152",
+    "firstSeen": 1797625324,
+    "lastSeen": 1797644417,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "KSFO",
+    "flight_hours": 5.3036,
+    "landing": 1
+  },
+  {
+    "icao24": "a0e956",
+    "callsign": "EJA158",
+    "firstSeen": 1797631109,
+    "lastSeen": 1797644891,
+    "estDepartureAirport": "KPSP",
+    "estArrivalAirport": "KMIA",
+    "flight_hours": 3.8283,
+    "landing": 1
+  },
+  {
+    "icao24": "a0fa8b",
+    "callsign": "EJA162",
+    "firstSeen": 1797641504,
+    "lastSeen": 1797644341,
+    "estDepartureAirport": "KVNY",
+    "estArrivalAirport": "KSJC",
+    "flight_hours": 0.7881,
+    "landing": 1
+  },
+  {
+    "icao24": "a13e8c",
+    "callsign": "N18CG",
+    "firstSeen": 1797643010,
+    "lastSeen": 1797646632,
+    "estDepartureAirport": "KCLT",
+    "estArrivalAirport": "8PS0",
+    "flight_hours": 1.0061,
+    "landing": 1
+  },
+  {
+    "icao24": "a147d6",
+    "callsign": "N1818C",
+    "firstSeen": 1797642798,
+    "lastSeen": 1797644252,
+    "estDepartureAirport": "KMRY",
+    "estArrivalAirport": "KSJC",
+    "flight_hours": 0.4039,
+    "landing": 1
+  },
+  {
+    "icao24": "a16629",
+    "callsign": "N19DM",
+    "firstSeen": 1797644479,
+    "lastSeen": 1797646475,
+    "estDepartureAirport": "WMKJ",
+    "estArrivalAirport": "WMSA",
+    "flight_hours": 0.5544,
+    "landing": 1
+  },
+  {
+    "icao24": "a16e72",
+    "callsign": "N1911W",
+    "firstSeen": 1797641505,
+    "lastSeen": 1797649783,
+    "estDepartureAirport": "KBEH",
+    "estArrivalAirport": "KFLL",
+    "flight_hours": 2.2994,
+    "landing": 1
+  },
+  {
+    "icao24": "a184d2",
+    "callsign": "HOB3",
+    "firstSeen": 1797636872,
+    "lastSeen": 1797648824,
+    "estDepartureAirport": "KFXE",
+    "estArrivalAirport": "KOKC",
+    "flight_hours": 3.32,
+    "landing": 1
+  },
+  {
+    "icao24": "a18842",
+    "callsign": "N1980G",
+    "firstSeen": 1797638171,
+    "lastSeen": 1797645616,
+    "estDepartureAirport": "KAPA",
+    "estArrivalAirport": "KTYS",
+    "flight_hours": 2.0681,
+    "landing": 1
+  },
+  {
+    "icao24": "a283fc",
+    "callsign": "N261PC",
+    "firstSeen": 1797642493,
+    "lastSeen": 1797647535,
+    "estDepartureAirport": "K46U",
+    "estArrivalAirport": "KHIO",
+    "flight_hours": 1.4006,
+    "landing": 1
+  },
+  {
+    "icao24": "a2b560",
+    "callsign": "LN274AH",
+    "firstSeen": 1797644462,
+    "lastSeen": 1797645424,
+    "estDepartureAirport": "KLUK",
+    "estArrivalAirport": "KDWU",
+    "flight_hours": 0.2672,
+    "landing": 1
+  },
+  {
+    "icao24": "a2c1ec",
+    "callsign": "EJA277",
+    "firstSeen": 1797644101,
+    "lastSeen": 1797645560,
+    "estDepartureAirport": "NY09",
+    "estArrivalAirport": "KBDR",
+    "flight_hours": 0.4053,
+    "landing": 1
+  },
+  {
+    "icao24": "a31bc5",
+    "callsign": "N3MT",
+    "firstSeen": 1797642004,
+    "lastSeen": 1797646201,
+    "estDepartureAirport": "KSNA",
+    "estArrivalAirport": "KSQL",
+    "flight_hours": 1.1658,
+    "landing": 1
+  },
+  {
+    "icao24": "a32746",
+    "callsign": "EJM302",
+    "firstSeen": 1797642288,
+    "lastSeen": 1797647846,
+    "estDepartureAirport": "16CO",
+    "estArrivalAirport": "KSNA",
+    "flight_hours": 1.5439,
+    "landing": 1
+  },
+  {
+    "icao24": "a3a160",
+    "callsign": "MVJ33",
+    "firstSeen": 1797641289,
+    "lastSeen": 1797645010,
+    "estDepartureAirport": "KBUR",
+    "estArrivalAirport": "KBUR",
+    "flight_hours": 1.0336,
+    "landing": 1
+  },
+  {
+    "icao24": "a3b7d1",
+    "callsign": "LXJ339",
+    "firstSeen": 1797633758,
+    "lastSeen": 1797645704,
+    "estDepartureAirport": "KEGE",
+    "estArrivalAirport": "KMMU",
+    "flight_hours": 3.3183,
+    "landing": 1
+  },
+  {
+    "icao24": "a3d3a9",
+    "callsign": "XSR346",
+    "firstSeen": 1797644399,
+    "lastSeen": 1797646567,
+    "estDepartureAirport": "KGJT",
+    "estArrivalAirport": "KFNL",
+    "flight_hours": 0.6022,
+    "landing": 1
+  },
+  {
+    "icao24": "a43f5a",
+    "callsign": "N373EF",
+    "firstSeen": 1797639127,
+    "lastSeen": 1797643602,
+    "estDepartureAirport": "4CO0",
+    "estArrivalAirport": "KLWC",
+    "flight_hours": 1.2431,
+    "landing": 1
+  },
+  {
+    "icao24": "a43f5a",
+    "callsign": "N373EF",
+    "firstSeen": 1797644716,
+    "lastSeen": 1797646958,
+    "estDepartureAirport": "KLWC",
+    "estArrivalAirport": "KSUX",
+    "flight_hours": 0.6228,
+    "landing": 1
+  },
+  {
+    "icao24": "a491ac",
+    "callsign": "PJC94",
+    "firstSeen": 1797640983,
+    "lastSeen": 1797644286,
+    "estDepartureAirport": "TN98",
+    "estArrivalAirport": "KPJC",
+    "flight_hours": 0.9175,
+    "landing": 1
+  },
+  {
+    "icao24": "a4c02f",
+    "callsign": "N405LA",
+    "firstSeen": 1797624190,
+    "lastSeen": 1797643345,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "KOAK",
+    "flight_hours": 5.3208,
+    "landing": 1
+  },
+  {
+    "icao24": "a4d8dc",
+    "callsign": "FFL668",
+    "firstSeen": 1797641608,
+    "lastSeen": 1797649375,
+    "estDepartureAirport": "KOCF",
+    "estArrivalAirport": "KPWK",
+    "flight_hours": 2.1575,
+    "landing": 1
+  },
+  {
+    "icao24": "a4e822",
+    "callsign": "EJM15",
+    "firstSeen": 1797637315,
+    "lastSeen": 1797645847,
+    "estDepartureAirport": "KSLC",
+    "estArrivalAirport": "KHOU",
+    "flight_hours": 2.37,
+    "landing": 1
+  },
+  {
+    "icao24": "a50329",
+    "callsign": "PJC22",
+    "firstSeen": 1797639487,
+    "lastSeen": 1797647823,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "KPJC",
+    "flight_hours": 2.3156,
+    "landing": 1
+  },
+  {
+    "icao24": "a51d43",
+    "callsign": "N429CC",
+    "firstSeen": 1797641278,
+    "lastSeen": 1797650437,
+    "estDepartureAirport": "KABQ",
+    "estArrivalAirport": "KEUL",
+    "flight_hours": 2.5442,
+    "landing": 1
+  },
+  {
+    "icao24": "a54beb",
+    "callsign": "PJC40",
+    "firstSeen": 1797643511,
+    "lastSeen": 1797647020,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "KPJC",
+    "flight_hours": 0.9747,
+    "landing": 1
+  },
+  {
+    "icao24": "a55a49",
+    "callsign": "N444JH",
+    "firstSeen": 1797641279,
+    "lastSeen": 1797644751,
+    "estDepartureAirport": "KEDC",
+    "estArrivalAirport": "55TX",
+    "flight_hours": 0.9644,
+    "landing": 1
+  },
+  {
+    "icao24": "a55b7f",
+    "callsign": "N444WT",
+    "firstSeen": 1797642988,
+    "lastSeen": 1797649744,
+    "estDepartureAirport": "KPSP",
+    "estArrivalAirport": "KHIO",
+    "flight_hours": 1.8767,
+    "landing": 1
+  },
+  {
+    "icao24": "a57666",
+    "callsign": "LXJ451",
+    "firstSeen": 1797639225,
+    "lastSeen": 1797649871,
+    "estDepartureAirport": "KSFB",
+    "estArrivalAirport": "KAUS",
+    "flight_hours": 2.9572,
+    "landing": 1
+  },
+  {
+    "icao24": "a58190",
+    "callsign": "N454GB",
+    "firstSeen": 1797639740,
+    "lastSeen": 1797643892,
+    "estDepartureAirport": "KBTL",
+    "estArrivalAirport": "KFCM",
+    "flight_hours": 1.1533,
+    "landing": 1
+  },
+  {
+    "icao24": "a58cb0",
+    "callsign": "LXJ457",
+    "firstSeen": 1797637264,
+    "lastSeen": 1797645798,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "KSUA",
+    "flight_hours": 2.3706,
+    "landing": 1
+  },
+  {
+    "icao24": "a5941e",
+    "callsign": "LXJ459",
+    "firstSeen": 1797642215,
+    "lastSeen": 1797649384,
+    "estDepartureAirport": "KAPA",
+    "estArrivalAirport": "KMKE",
+    "flight_hours": 1.9914,
+    "landing": 1
+  },
+  {
+    "icao24": "a59de5",
+    "callsign": "LXJ461",
+    "firstSeen": 1797640061,
+    "lastSeen": 1797645440,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "KDAL",
+    "flight_hours": 1.4942,
+    "landing": 1
+  },
+  {
+    "icao24": "a5b7e6",
+    "callsign": "LXJ468",
+    "firstSeen": 1797629543,
+    "lastSeen": 1797645247,
+    "estDepartureAirport": "KMDW",
+    "estArrivalAirport": "MMSD",
+    "flight_hours": 4.3622,
+    "landing": 1
+  },
+  {
+    "icao24": "a600e3",
+    "callsign": "TWY48",
+    "firstSeen": 1797640101,
+    "lastSeen": 1797644475,
+    "estDepartureAirport": "KLAS",
+    "estArrivalAirport": "KAPC",
+    "flight_hours": 1.215,
+    "landing": 1
+  },
+  {
+    "icao24": "a6286f",
+    "callsign": "N496X",
+    "firstSeen": 1797636225,
+    "lastSeen": 1797643292,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "KVNY",
+    "flight_hours": 1.9631,
+    "landing": 1
+  },
+  {
+    "icao24": "a65b61",
+    "callsign": "FTD509",
+    "firstSeen": 1797638625,
+    "lastSeen": 1797646380,
+    "estDepartureAirport": "KBNA",
+    "estArrivalAirport": "KAMA",
+    "flight_hours": 2.1542,
+    "landing": 1
+  },
+  {
+    "icao24": "a65f86",
+    "callsign": "N51EM",
+    "firstSeen": 1797642123,
+    "lastSeen": 1797643967,
+    "estDepartureAirport": "KDCA",
+    "estArrivalAirport": "KABE",
+    "flight_hours": 0.5122,
+    "landing": 1
+  },
+  {
+    "icao24": "a66a2e",
+    "callsign": "N512PM",
+    "firstSeen": 1797626498,
+    "lastSeen": 1797645599,
+    "estDepartureAirport": "TJSJ",
+    "estArrivalAirport": "KTEB",
+    "flight_hours": 5.3058,
+    "landing": 1
+  },
+  {
+    "icao24": "a69c29",
+    "callsign": "N525GT",
+    "firstSeen": 1797629423,
+    "lastSeen": 1797643441,
+    "estDepartureAirport": "KWVL",
+    "estArrivalAirport": "82FL",
+    "flight_hours": 3.8939,
+    "landing": 1
+  },
+  {
+    "icao24": "a6a6b4",
+    "callsign": "N528AP",
+    "firstSeen": 1797640087,
+    "lastSeen": 1797644153,
+    "estDepartureAirport": "KIWA",
+    "estArrivalAirport": "KPVU",
+    "flight_hours": 1.1294,
+    "landing": 1
+  },
+  {
+    "icao24": "a6d20f",
+    "callsign": "N539CA",
+    "firstSeen": 1797627116,
+    "lastSeen": 1797646126,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "KSAN",
+    "flight_hours": 5.2806,
+    "landing": 1
+  },
+  {
+    "icao24": "a6d20f",
+    "callsign": "N539CA",
+    "firstSeen": 1797648809,
+    "lastSeen": 1797650089,
+    "estDepartureAirport": "KSAN",
+    "estArrivalAirport": "KONT",
+    "flight_hours": 0.3556,
+    "landing": 1
+  },
+  {
+    "icao24": "a6f149",
+    "callsign": "N5465M",
+    "firstSeen": 1797630845,
+    "lastSeen": 1797645669,
+    "estDepartureAirport": "KLAS",
+    "estArrivalAirport": "KFRG",
+    "flight_hours": 4.1178,
+    "landing": 1
+  },
+  {
+    "icao24": "a70e99",
+    "callsign": "N554DG",
+    "firstSeen": 1797632247,
+    "lastSeen": 1797644014,
+    "estDepartureAirport": "KIAD",
+    "estArrivalAirport": "KAUS",
+    "flight_hours": 3.2686,
+    "landing": 1
+  },
+  {
+    "icao24": "a70e99",
+    "callsign": "N554DG",
+    "firstSeen": 1797645937,
+    "lastSeen": 1797647397,
+    "estDepartureAirport": "KAUS",
+    "estArrivalAirport": "KTME",
+    "flight_hours": 0.4056,
+    "landing": 1
+  },
+  {
+    "icao24": "a76644",
+    "callsign": "FDY408",
+    "firstSeen": 1797640436,
+    "lastSeen": 1797646404,
+    "estDepartureAirport": "KHRO",
+    "estArrivalAirport": "KDFW",
+    "flight_hours": 1.6578,
+    "landing": 1
+  },
+  {
+    "icao24": "a7a512",
+    "callsign": "N592CL",
+    "firstSeen": 1797635631,
+    "lastSeen": 1797646285,
+    "estDepartureAirport": "KSDL",
+    "estArrivalAirport": "KPWK",
+    "flight_hours": 2.9594,
+    "landing": 1
+  },
+  {
+    "icao24": "a7bd16",
+    "callsign": "N598WC",
+    "firstSeen": 1797635758,
+    "lastSeen": 1797645675,
+    "estDepartureAirport": "KBUR",
+    "estArrivalAirport": "KIAH",
+    "flight_hours": 2.7547,
+    "landing": 1
+  },
+  {
+    "icao24": "a7fe2d",
+    "callsign": "LXJ614",
+    "firstSeen": 1797624318,
+    "lastSeen": 1797644643,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "KLAX",
+    "flight_hours": 5.6458,
+    "landing": 1
+  },
+  {
+    "icao24": "a81b0b",
+    "callsign": "N621MD",
+    "firstSeen": 1797638373,
+    "lastSeen": 1797643690,
+    "estDepartureAirport": "KBCT",
+    "estArrivalAirport": "KPDK",
+    "flight_hours": 1.4769,
+    "landing": 1
+  },
+  {
+    "icao24": "a88d6c",
+    "callsign": "GHA97",
+    "firstSeen": 1797637214,
+    "lastSeen": 1797643991,
+    "estDepartureAirport": "KSLC",
+    "estArrivalAirport": "KFTW",
+    "flight_hours": 1.8825,
+    "landing": 1
+  },
+  {
+    "icao24": "a88de8",
+    "callsign": "N650NB",
+    "firstSeen": 1797635797,
+    "lastSeen": 1797644242,
+    "estDepartureAirport": "KSUA",
+    "estArrivalAirport": "KMDW",
+    "flight_hours": 2.3458,
+    "landing": 1
+  },
+  {
+    "icao24": "a89fe0",
+    "callsign": "LXJ655",
+    "firstSeen": 1797639681,
+    "lastSeen": 1797646391,
+    "estDepartureAirport": "KTPA",
+    "estArrivalAirport": "KCLE",
+    "flight_hours": 1.8639,
+    "landing": 1
+  },
+  {
+    "icao24": "a9538b",
+    "callsign": "WWI70",
+    "firstSeen": 1797638747,
+    "lastSeen": 1797646470,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "KTEB",
+    "flight_hours": 2.1453,
+    "landing": 1
+  },
+  {
+    "icao24": "a960ca",
+    "callsign": "N703MD",
+    "firstSeen": 1797639704,
+    "lastSeen": 1797649148,
+    "estDepartureAirport": "KHOU",
+    "estArrivalAirport": "MMSD",
+    "flight_hours": 2.6233,
+    "landing": 1
+  },
+  {
+    "icao24": "a9a867",
+    "callsign": "N721MS",
+    "firstSeen": 1797625419,
+    "lastSeen": 1797647727,
+    "estDepartureAirport": "NTAA",
+    "estArrivalAirport": "NZCH",
+    "flight_hours": 6.1967,
+    "landing": 1
+  },
+  {
+    "icao24": "a9cb5a",
+    "callsign": "N730DD",
+    "firstSeen": 1797644253,
+    "lastSeen": 1797647091,
+    "estDepartureAirport": "KNUQ",
+    "estArrivalAirport": "KBUR",
+    "flight_hours": 0.7883,
+    "landing": 1
+  },
+  {
+    "icao24": "aa6db8",
+    "callsign": "TWY70",
+    "firstSeen": 1797631943,
+    "lastSeen": 1797643468,
+    "estDepartureAirport": "MMSD",
+    "estArrivalAirport": "KGYY",
+    "flight_hours": 3.2014,
+    "landing": 1
+  },
+  {
+    "icao24": "aa918c",
+    "callsign": "N780LM",
+    "firstSeen": 1797638541,
+    "lastSeen": 1797650095,
+    "estDepartureAirport": "KIAD",
+    "estArrivalAirport": "KAPA",
+    "flight_hours": 3.2094,
+    "landing": 1
+  },
+  {
+    "icao24": "aaded0",
+    "callsign": "N8SW",
+    "firstSeen": 1797626672,
+    "lastSeen": 1797644917,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "KSJC",
+    "flight_hours": 5.0681,
+    "landing": 1
+  },
+  {
+    "icao24": "aafbfa",
+    "callsign": "WMN807",
+    "firstSeen": 1797639405,
+    "lastSeen": 1797646199,
+    "estDepartureAirport": "KBCT",
+    "estArrivalAirport": "KIAD",
+    "flight_hours": 1.8872,
+    "landing": 1
+  },
+  {
+    "icao24": "ab4797",
+    "callsign": "EPI394",
+    "firstSeen": 1797644631,
+    "lastSeen": 1797648457,
+    "estDepartureAirport": "KGYI",
+    "estArrivalAirport": "KGYI",
+    "flight_hours": 1.0628,
+    "landing": 1
+  },
+  {
+    "icao24": "ab5c6c",
+    "callsign": "TWY831",
+    "firstSeen": 1797630328,
+    "lastSeen": 1797646358,
+    "estDepartureAirport": "KLUK",
+    "estArrivalAirport": "KMRY",
+    "flight_hours": 4.4528,
+    "landing": 1
+  },
+  {
+    "icao24": "ab5c9e",
+    "callsign": "JAS302",
+    "firstSeen": 1797635929,
+    "lastSeen": 1797643314,
+    "estDepartureAirport": "KBJC",
+    "estArrivalAirport": "KLAX",
+    "flight_hours": 2.0514,
+    "landing": 1
+  },
+  {
+    "icao24": "ac380d",
+    "callsign": "N887CE",
+    "firstSeen": 1797642273,
+    "lastSeen": 1797644844,
+    "estDepartureAirport": "KBUR",
+    "estArrivalAirport": "KLAS",
+    "flight_hours": 0.7142,
+    "landing": 1
+  },
+  {
+    "icao24": "ac6fdf",
+    "callsign": "N900HD",
+    "firstSeen": 1797633757,
+    "lastSeen": 1797643666,
+    "estDepartureAirport": "MHUG",
+    "estArrivalAirport": "KAUS",
+    "flight_hours": 2.7525,
+    "landing": 1
+  },
+  {
+    "icao24": "ad0887",
+    "callsign": "EJA939",
+    "firstSeen": 1797639416,
+    "lastSeen": 1797644817,
+    "estDepartureAirport": "KMDW",
+    "estArrivalAirport": "KAUO",
+    "flight_hours": 1.5003,
+    "landing": 1
+  },
+  {
+    "icao24": "ad1ca5",
+    "callsign": "N944GL",
+    "firstSeen": 1797639858,
+    "lastSeen": 1797643451,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "KSDL",
+    "flight_hours": 0.9981,
+    "landing": 1
+  },
+  {
+    "icao24": "ad4454",
+    "callsign": "N954JJ",
+    "firstSeen": 1797643073,
+    "lastSeen": 1797645653,
+    "estDepartureAirport": "KTEB",
+    "estArrivalAirport": "KBED",
+    "flight_hours": 0.7167,
+    "landing": 1
+  },
+  {
+    "icao24": "ad5a63",
+    "callsign": "N96G",
+    "firstSeen": 1797641151,
+    "lastSeen": 1797648103,
+    "estDepartureAirport": "KABQ",
+    "estArrivalAirport": "KSBA",
+    "flight_hours": 1.9311,
+    "landing": 1
+  },
+  {
+    "icao24": "ad5b14",
+    "callsign": "N96PB",
+    "firstSeen": 1797639159,
+    "lastSeen": 1797644183,
+    "estDepartureAirport": "KILM",
+    "estArrivalAirport": "KHPN",
+    "flight_hours": 1.3956,
+    "landing": 1
+  },
+  {
+    "icao24": "ad60ab",
+    "callsign": "NEW961",
+    "firstSeen": 1797641553,
+    "lastSeen": 1797649157,
+    "estDepartureAirport": "KBCT",
+    "estArrivalAirport": "KOSU",
+    "flight_hours": 2.1122,
+    "landing": 1
+  },
+  {
+    "icao24": "ad73df",
+    "callsign": "EJA966",
+    "firstSeen": 1797638868,
+    "lastSeen": 1797644050,
+    "estDepartureAirport": "KADS",
+    "estArrivalAirport": "KELP",
+    "flight_hours": 1.4394,
+    "landing": 1
+  },
+  {
+    "icao24": "ad97a7",
+    "callsign": "EJA975",
+    "firstSeen": 1797644789,
+    "lastSeen": 1797647590,
+    "estDepartureAirport": "KMSP",
+    "estArrivalAirport": "IA17",
+    "flight_hours": 0.7781,
+    "landing": 1
+  },
+  {
+    "icao24": "add303",
+    "callsign": "N990DW",
+    "firstSeen": 1797640043,
+    "lastSeen": 1797645756,
+    "estDepartureAirport": "KSJC",
+    "estArrivalAirport": "KPHX",
+    "flight_hours": 1.5869,
+    "landing": 1
+  },
+  {
+    "icao24": "c0460c",
+    "callsign": "PSC5811",
+    "firstSeen": 1797643643,
+    "lastSeen": 1797645455,
+    "estDepartureAirport": "CYHU",
+    "estArrivalAirport": "CNV9",
+    "flight_hours": 0.5033,
+    "landing": 1
+  },
+  {
+    "icao24": "c06a7c",
+    "callsign": "SYB021",
+    "firstSeen": 1797621551,
+    "lastSeen": 1797645430,
+    "estDepartureAirport": "CYYC",
+    "estArrivalAirport": "PHOG",
+    "flight_hours": 6.6331,
+    "landing": 1
+  },
+  {
+    "icao24": "e48757",
+    "callsign": "PRXLS",
+    "firstSeen": 1797630658,
+    "lastSeen": 1797648013,
+    "estDepartureAirport": "SDNI",
+    "estArrivalAirport": "SBBE",
+    "flight_hours": 4.8208,
+    "landing": 1
+  },
+  {
+    "icao24": "e491b2",
+    "callsign": "PRFRT",
+    "firstSeen": 1797646445,
+    "lastSeen": 1797649320,
+    "estDepartureAirport": null,
+    "estArrivalAirport": "SDIU",
+    "flight_hours": 0.7986,
+    "landing": 1
+  }
+]
