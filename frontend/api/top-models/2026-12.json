@@ -4,44 +4,50 @@
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 2000",
-      "total_hours": 792.7,
-      "total_landings": 509
+      "total_hours": 837.5,
+      "total_landings": 528
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G650",
-      "total_hours": 961.0,
-      "total_landings": 435
+      "total_hours": 1015.2,
+      "total_landings": 458
     },
     {
       "aircraft_manufacturer": "Bombardier",
       "aircraft_model": "Global 6000",
-      "total_hours": 1112.7,
-      "total_landings": 411
+      "total_hours": 1138.1,
+      "total_landings": 426
     },
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 900",
-      "total_hours": 602.0,
-      "total_landings": 353
+      "total_hours": 637.8,
+      "total_landings": 370
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G550",
-      "total_hours": 862.3,
-      "total_landings": 351
+      "total_hours": 902.4,
+      "total_landings": 370
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G450",
-      "total_hours": 633.4,
-      "total_landings": 319
+      "total_hours": 666.7,
+      "total_landings": 337
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
       "aircraft_model": "Citation X",
-      "total_hours": 392.2,
-      "total_landings": 280
+      "total_hours": 400.6,
+      "total_landings": 287
+    },
+    {
+      "aircraft_manufacturer": "Bombardier",
+      "aircraft_model": "Learjet",
+      "total_hours": 277.8,
+      "total_landings": 207
     },
     {
       "aircraft_manufacturer": "Embraer",
@@ -50,16 +56,10 @@
       "total_landings": 205
     },
     {
-      "aircraft_manufacturer": "Bombardier",
-      "aircraft_model": "Learjet",
-      "total_hours": 264.2,
-      "total_landings": 198
-    },
-    {
       "aircraft_manufacturer": "Pilatus",
       "aircraft_model": "PC-24",
-      "total_hours": 198.8,
-      "total_landings": 155
+      "total_hours": 210.6,
+      "total_landings": 163
     }
   ]
 }
