@@ -3,32 +3,32 @@
   "data": [
     {
       "aircraft_manufacturer": "Gulfstream",
-      "total_hours": 3675.5,
-      "total_landings": 1649,
-      "market_share_pct": 32.6
+      "total_hours": 3688.3,
+      "total_landings": 1656,
+      "market_share_pct": 32.5
     },
     {
       "aircraft_manufacturer": "Bombardier",
-      "total_hours": 2875.6,
-      "total_landings": 1410,
-      "market_share_pct": 25.5
+      "total_hours": 2913.3,
+      "total_landings": 1422,
+      "market_share_pct": 25.7
     },
     {
       "aircraft_manufacturer": "Dassault",
-      "total_hours": 2512.0,
-      "total_landings": 1464,
+      "total_hours": 2527.9,
+      "total_landings": 1472,
       "market_share_pct": 22.3
     },
     {
       "aircraft_manufacturer": "Cessna (Textron)",
-      "total_hours": 1218.9,
-      "total_landings": 958,
+      "total_hours": 1222.5,
+      "total_landings": 961,
       "market_share_pct": 10.8
     },
     {
       "aircraft_manufacturer": "Embraer",
-      "total_hours": 551.3,
-      "total_landings": 446,
+      "total_hours": 553.3,
+      "total_landings": 449,
       "market_share_pct": 4.9
     },
     {
@@ -41,7 +41,7 @@
       "aircraft_manufacturer": "Eclipse Aerospace",
       "total_hours": 152.5,
       "total_landings": 163,
-      "market_share_pct": 1.4
+      "market_share_pct": 1.3
     }
   ]
 }
