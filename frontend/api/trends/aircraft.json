@@ -45,7 +45,8 @@
     "2026-09",
     "2026-10",
     "2026-11",
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
   "manufacturers": {
     "Gulfstream": {
@@ -230,8 +231,12 @@
         "landings": 1281
       },
       "2026-12": {
-        "hours": 4886.0,
-        "landings": 2226
+        "hours": 4904.6,
+        "landings": 2235
+      },
+      "2027-01": {
+        "hours": 0.2,
+        "landings": 1
       }
     },
     "Dassault": {
@@ -416,8 +421,8 @@
         "landings": 1283
       },
       "2026-12": {
-        "hours": 3658.2,
-        "landings": 2076
+        "hours": 3700.5,
+        "landings": 2088
       }
     },
     "Cessna (Textron)": {
@@ -602,8 +607,8 @@
         "landings": 662
       },
       "2026-12": {
-        "hours": 1764.7,
-        "landings": 1356
+        "hours": 1780.3,
+        "landings": 1363
       }
     },
     "Bombardier": {
@@ -788,8 +793,12 @@
         "landings": 1042
       },
       "2026-12": {
-        "hours": 4024.3,
-        "landings": 1956
+        "hours": 4043.9,
+        "landings": 1964
+      },
+      "2027-01": {
+        "hours": 0.4,
+        "landings": 1
       }
     },
     "Embraer": {
@@ -974,8 +983,8 @@
         "landings": 308
       },
       "2026-12": {
-        "hours": 777.7,
-        "landings": 604
+        "hours": 779.0,
+        "landings": 605
       }
     },
     "Pilatus": {
@@ -1160,8 +1169,8 @@
         "landings": 176
       },
       "2026-12": {
-        "hours": 410.4,
-        "landings": 315
+        "hours": 412.0,
+        "landings": 317
       }
     },
     "Eclipse Aerospace": {
