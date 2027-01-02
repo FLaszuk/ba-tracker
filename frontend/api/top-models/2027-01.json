@@ -4,20 +4,26 @@
     {
       "aircraft_manufacturer": "Bombardier",
       "aircraft_model": "Global 6000",
-      "total_hours": 103.3,
-      "total_landings": 33
+      "total_hours": 104.2,
+      "total_landings": 35
     },
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 2000",
-      "total_hours": 54.6,
-      "total_landings": 30
+      "total_hours": 58.1,
+      "total_landings": 33
     },
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G450",
-      "total_hours": 61.8,
-      "total_landings": 26
+      "total_hours": 64.3,
+      "total_landings": 27
+    },
+    {
+      "aircraft_manufacturer": "Cessna (Textron)",
+      "aircraft_model": "Citation X",
+      "total_hours": 42.8,
+      "total_landings": 24
     },
     {
       "aircraft_manufacturer": "Gulfstream",
@@ -28,38 +34,32 @@
     {
       "aircraft_manufacturer": "Gulfstream",
       "aircraft_model": "G550",
-      "total_hours": 46.0,
-      "total_landings": 19
+      "total_hours": 53.0,
+      "total_landings": 21
     },
     {
-      "aircraft_manufacturer": "Cessna (Textron)",
-      "aircraft_model": "Citation X",
-      "total_hours": 31.3,
+      "aircraft_manufacturer": "Embraer",
+      "aircraft_model": "Phenom 300",
+      "total_hours": 22.4,
       "total_landings": 15
     },
     {
       "aircraft_manufacturer": "Dassault",
       "aircraft_model": "Falcon 900",
-      "total_hours": 14.3,
-      "total_landings": 11
+      "total_hours": 15.3,
+      "total_landings": 12
     },
     {
-      "aircraft_manufacturer": "Embraer",
-      "aircraft_model": "Phenom 300",
-      "total_hours": 15.8,
-      "total_landings": 9
+      "aircraft_manufacturer": "Bombardier",
+      "aircraft_model": "Challenger 350",
+      "total_hours": 19.5,
+      "total_landings": 11
     },
     {
       "aircraft_manufacturer": "Bombardier",
       "aircraft_model": "Learjet",
-      "total_hours": 10.9,
-      "total_landings": 8
-    },
-    {
-      "aircraft_manufacturer": "Pilatus",
-      "aircraft_model": "PC-24",
-      "total_hours": 9.2,
-      "total_landings": 8
+      "total_hours": 13.8,
+      "total_landings": 10
     }
   ]
 }
